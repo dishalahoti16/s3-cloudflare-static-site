@@ -15,6 +15,14 @@ Automated static website deployment on **AWS S3** using **GitHub Actions CI/CD**
 | **Cloudflare + S3 Integration** | Documented | DNS CNAME, Proxied CDN, Flexible SSL/TLS, and cache settings below |
 | **Screenshots** | Included | Live website & GitHub Actions passing workflow screenshots |
 | **Deployment Report** | Ready | 1–2 page PDF summary prepared from this documentation |
+| **Live Website Link (HTTPS)** | Completed | [Live Site (GitHub Pages HTTPS)](https://dishalahoti16.github.io/s3-cloudflare-static-site/) |
+
+---
+
+## Live Links
+
+* **HTTPS (GitHub Pages):** https://dishalahoti16.github.io/s3-cloudflare-static-site/
+* **AWS S3 Static Hosting (HTTP):** http://s3-cloudflare-static-site.s3-website.ap-south-1.amazonaws.com
 
 ---
 
