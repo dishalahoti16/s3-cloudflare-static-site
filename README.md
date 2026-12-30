@@ -157,8 +157,8 @@ To serve the S3 static website over **HTTPS** with a custom domain and global ca
 ## Screenshots
 
 ### GitHub Actions Workflow (Passing in ~9s)
-![GitHub Actions Deploy](<img width="1578" height="371" alt="Screenshot 2026-12-30 095700" src="https://github.com/user-attachments/assets/e86b0cf9-8841-4b3e-9c70-f7dc314bf89f" />
-)
+<img width="660" height="292" alt="image" src="https://github.com/user-attachments/assets/7ca1ea73-b7f6-4951-896c-9ec691a9e14a" />
+
 
 ### Live Static Website on AWS S3
 ![Live Static Website](screenshots/live-site.png)
